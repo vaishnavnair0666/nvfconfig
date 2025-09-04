@@ -25,21 +25,11 @@
           enableManpages = true;
 
           settings = {
-            vim.opt.number = true;
-            vim.opt.relativenumber = true;
+            number = true;
+            relativenumber = true;
           };
-
-          plugins = {
-            telescope.enable = true;
-            treesitter.enable = true;
             lsp = {
               enable = true;
-              servers = {
-                tsserver.enable = true;
-                svelte.enable = true;
-                pyright.enable = true;
-              };
-            };
           };
         };
       };
