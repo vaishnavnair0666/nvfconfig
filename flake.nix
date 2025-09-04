@@ -28,9 +28,6 @@
             number = true;
             relativenumber = true;
           };
-            lsp = {
-              enable = true;
-          };
         };
       };
     };
